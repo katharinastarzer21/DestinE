@@ -5,6 +5,11 @@ project:
   - file: index.md
   - title: Contribute
     file: contribute.md
+  - title: TESTCOOKBOOK
+    file: galleries/TESTCOOKBOOK.md
+    children:
+    - file: production/TESTCOOKBOOK/notebooks/template.ipynb
+      hidden: true
   - title: STACK
     file: galleries/STACK.md
     children:
@@ -14,9 +19,24 @@ project:
       hidden: true
     - file: production/STACK/STACK-Python-Client-Dask.ipynb
       hidden: true
+  - title: HOOK
+    file: galleries/HOOK.md
+    children:
+    - file: production/HOOK/DEDL-Hook_access.ipynb
+      hidden: true
+    - file: production/HOOK/DEDL-Hook_data_harvest.ipynb
+      hidden: true
+    - file: production/HOOK/Tutorial.ipynb
+      hidden: true
+    - file: production/HOOK/test_staging.ipynb
+      hidden: true
   - title: HDA
     file: galleries/HDA.md
     children:
+    - file: production/HDA/PySTAC/HDA-PyStac-Client.ipynb
+      hidden: true
+    - file: production/HDA/CDS_data/DEDL-HDA-EO.ECMWF.DAT.REANALYSIS_ERA5_SINGLE_LEVELS.ipynb
+      hidden: true
     - file: production/HDA/EUM_data/DEDL-HDA-EO.EUM.DAT.METOP.AVHRRL1.ipynb
       hidden: true
     - file: production/HDA/EUM_data/DEDL-HDA-EO.EUM.DAT.MSG-1.5.ipynb
@@ -24,12 +44,6 @@ project:
     - file: production/HDA/EUM_data/DEDL-HDA-EO.EUM.DAT.MTG.ipynb
       hidden: true
     - file: production/HDA/EUM_data/DEDL-HDA-EO.EUM.DAT.SENTINEL-3.OL_1_ERR___.ipynb
-      hidden: true
-    - file: production/HDA/PySTAC/HDA-PyStac-Client.ipynb
-      hidden: true
-    - file: production/HDA/EODAG/HDA-EODAG-full-version.ipynb
-      hidden: true
-    - file: production/HDA/EODAG/HDA-EODAG-quick-start.ipynb
       hidden: true
     - file: production/HDA/DestinE_Digital_Twins/ClimateDT-ExtractLocationValues.ipynb
       hidden: true
@@ -57,23 +71,9 @@ project:
       hidden: true
     - file: production/HDA/REST/HDA-REST-quick-start.ipynb
       hidden: true
-    - file: production/HDA/CDS_data/DEDL-HDA-EO.ECMWF.DAT.REANALYSIS_ERA5_SINGLE_LEVELS.ipynb
+    - file: production/HDA/EODAG/HDA-EODAG-full-version.ipynb
       hidden: true
-  - title: HOOK
-    file: galleries/HOOK.md
-    children:
-    - file: production/HOOK/DEDL-Hook_access.ipynb
-      hidden: true
-    - file: production/HOOK/DEDL-Hook_data_harvest.ipynb
-      hidden: true
-    - file: production/HOOK/Tutorial.ipynb
-      hidden: true
-    - file: production/HOOK/test_staging.ipynb
-      hidden: true
-  - title: TESTCOOKBOOK
-    file: galleries/TESTCOOKBOOK.md
-    children:
-    - file: production/TESTCOOKBOOK/notebooks/template.ipynb
+    - file: production/HDA/EODAG/HDA-EODAG-quick-start.ipynb
       hidden: true
   - title: SECOND
     file: galleries/SECOND.md
